@@ -59,6 +59,7 @@
 
 ### Documentation
 
+* [ENHANCEMENT] Document architecture for the block-builder and block-builder-scheduler components. #16454
 * [ENHANCEMENT] Expand Azure Workload Identity guidance for blob storage. #16331
 
 ### Tools
